@@ -1,2 +1,8 @@
-# to-do-list
-A simple To-Do List web app using HTML, CSS, and JavaScript.
+# To-Do List
+
+This is a simple To-Do List web application built using HTML, CSS, and JavaScript.
+
+Features:
+- Add tasks
+- Delete tasks
+- Mark tasks as completed
